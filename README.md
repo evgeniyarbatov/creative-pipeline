@@ -4,7 +4,7 @@
 ![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black?logo=llama&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent%20AI-purple)
 
-Extracts artist memory from raw transcripts using CrewAI + Ollama — not captions, not marketing copy. The goal is to preserve what you were thinking when you made a piece, including the parts that never resolved. See `ROADMAP.md` and `docs/philosophy.md` for the full direction.
+Extracts artist memory from raw transcripts using CrewAI + Ollama — not captions, not marketing copy. The goal is to preserve what you were thinking when you made a piece, including the parts that never resolved. It is for artists who record themselves talking about their work and want to keep the raw thinking.
 
 ## Quick Start
 
@@ -30,6 +30,7 @@ make run
 
 ## Docs
 
+- Data flow: `docs/architecture.md`
 - Getting started and transcripts: `docs/getting-started.md`
 - Voice Memos transcript steps: `docs/transcripts.md`
 - Configuration and CLI options: `docs/configuration.md`

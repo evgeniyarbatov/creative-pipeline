@@ -1,6 +1,6 @@
 # Philosophy
 
-Creative Pipeline preserves what an artist was thinking when they made a piece. It does not produce captions, tags, or descriptions meant for an audience. See `ROADMAP.md` for the full direction.
+Creative Pipeline preserves what an artist was thinking when they made a piece. It does not produce captions, tags, or descriptions meant for an audience.
 
 ## Principles
 
