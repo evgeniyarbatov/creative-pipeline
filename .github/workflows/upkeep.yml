@@ -1,0 +1,13 @@
+name: upkeep
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  upkeep:
+    uses: evgeniyarbatov/evgeniyarbatov/.github/workflows/upkeep.yml@main
