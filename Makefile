@@ -17,7 +17,8 @@ run-extract: setup ollama-pull
 	@uv run python scripts/extract_pipeline.py --model $(OLLAMA_MODEL)
 
 test: setup
-	@uv run python -m pytest -q
+	@uv run coverage run -m pytest -q
+	@uv run coverage report
 
 lock:
 	@uv lock

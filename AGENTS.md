@@ -24,7 +24,7 @@ Requires Ollama installed and running; `make run` pulls `OLLAMA_MODEL` (default 
 - Transcripts and generated outputs live outside the repo (`~/Documents/art-talks/`), not under `examples/`.
 - `tags.txt` generation is a legacy, opt-in-by-default derivation — see `docs/configuration.md` before changing its default.
 - Design principles: [docs/philosophy.md](docs/philosophy.md). Data flow: [docs/architecture.md](docs/architecture.md).
-- Tests: `make test` (pytest, offline, no Ollama required for most of the suite except where a test explicitly exercises Ollama options).
+- Tests: `make test` (pytest, fails if coverage drops, offline, no Ollama required for most of the suite except where a test explicitly exercises Ollama options).
 
 ## Before you finish a change
 

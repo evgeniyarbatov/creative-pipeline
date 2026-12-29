@@ -11,6 +11,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "coverage>=7.10",
     "mypy>=2.3.0",
     "pytest",
     "types-pyyaml>=6.0.12.20260518",
@@ -39,3 +40,12 @@ python_version = "3.12"
 strict = true
 warn_return_any = true
 warn_unused_ignores = true
+
+[tool.coverage.run]
+source = ["scripts"]
+branch = true
+
+# Raise fail_under as tests are added; never lower it.
+[tool.coverage.report]
+show_missing = true
+fail_under = 67
